@@ -4,10 +4,10 @@
 
 ## Установка
 
-После получения доступа к репозиторию выполните в терминале
+Выполните в терминале
 
 ```sh
-git clone https://github.com/AleksanderGuzich/tailor-cv.git ~/.agents/skills/tailor-cv
+git clone https://github.com/AliaksandrHuzich231/tailor-cv.git ~/.agents/skills/tailor-cv
 ```
 
 Если папка назначения уже существует, сначала проверьте её содержимое.
